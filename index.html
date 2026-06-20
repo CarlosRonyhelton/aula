@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rede Social</title>
+
+    <style>
+
+        .botaoCurtir{
+            background-color: #7986CB;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        
+        .botaoComentar{
+            background-color: #00897B;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .postagem{
+            background-color: white;
+            margin: auto;
+            max-width: 500px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+
+
+</head>
+<body>
+
+    <div class="postagem">
+
+        <h1> Aula de Programação </h1>
+        <p > Estou aprendendo a programar para web  Estou aprendendo a programar para web
+Estou aprendendo a programar para web Estou aprendendo a programar para web Estou aprendendo a programar para web
+        </p>
+
+        <button class="botaoCurtir" onclick="curtir();"> Curtir</button>
+    
+        <p> Curtidas: <span id="numero">0</span> </p>
+
+        <input type="text">
+
+        <button class="botaoComentar">Enviar comentário</button>
+
+    </div>
+
+
+    <script>
+
+        var curtidas = 0;
+
+        function curtir(){
+            curtidas = curtidas + 1;
+            document.getElementById("numero").innerText = curtidas;
+        }
+
+
+    </script>
+
+</body>
+</html>
